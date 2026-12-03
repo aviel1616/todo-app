@@ -1,0 +1,18 @@
+<svg width="110" height="72" viewBox="0 0 400 260" role="img" aria-label="FreeToDoList logo" class="h-auto" xmlns="http://www.w3.org/2000/svg">
+              <!-- Icon -->
+              <g>
+                <!-- Rounded square outline -->
+                <rect x="110" y="10" width="180" height="180" rx="45" ry="45" fill="none" stroke="currentColor" stroke-width="16" class="text-gray-900 dark:text-white"></rect>
+
+                <!-- Green circle -->
+                <circle cx="200" cy="100" r="60" fill="#22c55e"></circle>
+
+                <!-- Checkmark -->
+                <path d="M170 100 L190 120 L235 65" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" class="text-gray-900 dark:text-white"></path>
+              </g>
+
+              <!-- Text -->
+              <text x="200" y="235" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="700" fill="currentColor" class="text-gray-900 dark:text-white">
+                FreeToDoList
+              </text>
+            </svg>
